@@ -15,9 +15,30 @@
 		</right>
 	</object>
 	<object>
+		<name>Subsystem.MCP_Claude</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>CommonForm.MCP_НастройкаДоступа</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>HTTPService.MCP_Метаданные.URLTemplate.ОбластьЗаписи.Method.Выполнить</name>
 		<right>
 			<name>Use</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>CommonCommand.MCP_ОткрытьНастройкуДоступа</name>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>

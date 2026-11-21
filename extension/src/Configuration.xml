@@ -51,7 +51,7 @@
 			<ScriptVariant>Russian</ScriptVariant>
 			<DefaultRoles/>
 			<Vendor/>
-			<Version>1.3.0</Version>
+			<Version>1.4.0</Version>
 			<BriefInformation/>
 			<DetailedInformation/>
 			<Copyright/>
@@ -59,11 +59,15 @@
 			<ConfigurationInformationAddress/>
 		</Properties>
 		<ChildObjects>
+			<Subsystem>MCP_Claude</Subsystem>
 			<Role>MCP_ДоступКМетаданным</Role>
 			<Role>MCP_АтомарнаяЗапись</Role>
 			<Role>MCP_НастройкаЗаписи</Role>
+			<CommonModule>MCP_НастройкаДоступаСервер</CommonModule>
 			<HTTPService>MCP_Метаданные</HTTPService>
 			<Constant>MCP_ОбластьЗаписи</Constant>
+			<CommonForm>MCP_НастройкаДоступа</CommonForm>
+			<CommonCommand>MCP_ОткрытьНастройкуДоступа</CommonCommand>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
