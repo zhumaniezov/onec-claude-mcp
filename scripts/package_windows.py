@@ -16,6 +16,7 @@ def main():
     files = {
         name: root / name
         for name in (
+            "LICENSE",
             "README.md",
             "examples/profiles.example.json",
             "extension/OneCMCP.cfe",
